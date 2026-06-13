@@ -1,0 +1,10 @@
+title       = "fastai"
+baseURL     = "https://fastai-cli.tamnd.com/"
+description = "Browse fast.ai courses and blog posts"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/fastai-cli"
